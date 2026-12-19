@@ -1,0 +1,27 @@
+NoteVoice - App Android native ecran verrouille
+===============================================
+CE QUE FAIT L'APP
+- Ecoute le micro en arriere-plan (Foreground Service type microphone)
+- Fonctionne ecran verrouille / eteint
+- Detecte les 12 notes : DO, DO DIESE, RE, RE DIESE, MI, FA, FA DIESE, SOL, SOL DIESE, LA, LA DIESE, SI (toutes octaves)
+- Annonce la note en francais dans les ecouteurs (synthese vocale Android)
+- Affiche la note dans la notification (visible ecran verrouille)
+
+POUR OBTENIR LE FICHIER .APK A INSTALLER SUR TON TELEPHONE
+Option A (sans PC, recommandee) : GitHub Actions
+ 1. Cree un compte gratuit sur github.com
+ 2. Cree un depot "NoteVoice", envoie-y tous les fichiers de ce zip
+ 3. Ajoute le fichier .github/workflows/build.yml fourni
+ 4. Onglet Actions > le build demarre > telecharge l'APK genere
+Option B (avec PC) : Android Studio
+ 1. Installe Android Studio (gratuit)
+ 2. Open > choisis ce dossier
+ 3. Branche ton telephone en USB (debogage USB active) ou Build > Build APK
+ 4. Installe l'APK sur ton telephone
+
+IMPORTANT ANDROID
+- Autorise : Micro + Notifications
+- Reglages > Batterie > NoteVoice > Ne pas optimiser (sinon Android peut couper l'ecoute)
+- Sur Tecno/Infinix/Xiaomi : autorise aussi "Demarrage automatique" / "Activite en arriere-plan"
+
+IPHONE : impossible avec ce projet. iOS exige un Mac + Xcode + compte developpeur Apple.
